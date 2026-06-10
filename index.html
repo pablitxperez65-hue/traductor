@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura Otomí Temoaya</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+
+<header class="text-center">
+    <div class="container">
+        <h1>Cultura Otomí Temoaya</h1>
+        <p></p>
+    </div>
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">Otomí</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tradiciones">Tradiciones</a></li>
+                <li class="nav-item"><a class="nav-link" href="#artesanias">Artesanías</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gastronomia">Gastronomía</a></li>
+                <li class="nav-item"><a class="nav-link" href="#vestimenta">Vestimenta</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+-------
+<!-- TRADUCTOR OTOMÍ -->
+
+<section id="traductor" class="bg-light">
+    <div class="container">
+        <h2>Traductor Otomi</h2>
+        <p>Escribe una palabra en otomí o español:</p>
+
+        <div class="row g-2">
+            <div class="col-md-5">
+                <input type="text" id="entrada" class="form-control" placeholder="Ej: kamadi / gracias">
+            </div>
+
+            <div class="col-md-3">
+                <select id="direccion" class="form-select">
+                    <option value="otomi-es">Otomí → Español</option>
+                    <option value="es-otomi">Español → Otomí</option>
+                </select>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-success w-100" onclick="traducir()">Traducir</button>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-secondary w-100" onclick="hablar()">🔊 Audio</button>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <h4>Resultado:</h4>
+            <p id="resultado" class="fw-bold text-success"></p>
+        </div>
+    </div>
+</section>
+
+<!-- FORMULARIO -->
+<section id="formulario" class="bg-light">
+    <div class="container">
+    <h4>Agregar nueva palabra</h4>
+
+    <div class="row g-2">
+        <div class="col-md-4">
+            <input type="text" id="nuevaOtomi" class="form-control" placeholder="Otomí">
+        </div>
+
+        <div class="col-md-4">
+            <input type="text" id="nuevoEspanol" class="form-control" placeholder="Español">
+        </div>
+
+        <div class="col-md-4">
+            <button class="btn btn-primary w-100" onclick="agregarPalabra()">Guardar</button>
+        </div>
+    </div>
+    </div>
+</section>
+---------
+<section id="historia" class="container">
+    <h2>Historia</h2>
+    <p>Orígenes prehispánicos
+La historia de Temoaya, un municipio ubicado en el Estado de México, se remonta a la época prehispánica. Durante la época precolombina, la región fue habitada por los otomíes, quienes se establecieron en el lugar debido a su clima templado y su rica biodiversidad. Posteriormente, con la llegada de los españoles, Temoaya se convirtió en un importante centro comercial y religioso.
+<p></p>
+Temoaya fue fundada oficialmente el 22 de marzo de 1593. Este municipio en el Estado de México es conocido por su rica historia y su patrimonio cultural, siendo considerado la patria del pueblo otomí. La historia de Temoaya se remonta a la época prehispánica, donde los otomíes habitaban la región, y ha sido un importante centro de evangelización y comercio desde la llegada de los españoles. 
+</p>
+
+<div class="row g-3">
+            <div class="col-md-6">
+                <img src="img/ant.jpeg" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-6">
+                <img src="img/des.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            
+        </div>
+
+</section>
+
+<section id="tradiciones" class="bg-light">
+    <div class="container">
+        <h2>Tradiciones</h2>
+        <p> Tapetes anudados a mano
+
+Temoaya es famoso por sus tapetes estilo persa, elaborados completamente a mano en el Centro Ceremonial Otomí.
+Estos tapetes usan lana virgen teñida con tintes naturales y diseños que mezclan patrones otomíes con influencias orientales.
+<p>Fiestas patronales
+
+Las celebraciones religiosas son clave, especialmente en honor a Santiago Apóstol (julio). Incluyen:
+
+Danzas tradicionales
+Procesiones
+Música de banda
+Juegos pirotécnicos</p>
+
+</p>
+<p>Gastronomía tradicional
+
+La comida refleja la cultura otomí:
+
+Barbacoa
+Tlacoyos
+Quelites
+Pulque
+</p>
+
+</p>
+<div class="row g-3">
+            <div class="col-md-6">
+                <img src="img/muer.jpeg" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-6">
+                <img src="img/feria.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            
+        </div>
+    <h2>Artesanías</h2>
+    <p> Tapetes anudados a mano
+
+Son la artesanía más famosa. Se elaboran en el Centro Ceremonial Otomí y en talleres familiares.
+
+Hechos con lana virgen
+Teñidos con tintes naturales
+Técnica de anudado tipo persa (nudo turco)
+Diseños geométricos y símbolos otomíes
+
+Estos tapetes pueden tardar semanas o meses en terminarse, dependiendo del tamaño.
+
+<p>Bordados otomíes
+
+Muy coloridos y llenos de significado cultural:
+
+Figuras de animales, flores y elementos de la naturaleza
+Hechos a mano en blusas, manteles y servilletas
+Cada diseño representa parte de la cosmovisión otomí</p>
+<p>Tejidos de lana
+
+Además de tapetes, se elaboran:
+
+Gabanes
+Rebozos
+Bufandas
+
+Todo con técnicas tradicionales de telar.</p>
+
+<p>Artesanía en madera
+
+En menor escala, también hay:
+
+Figuras talladas
+Utensilios tradicionales</p>
+Significado cultural
+
+Más que objetos decorativos, estas artesanías:
+
+Representan la identidad del pueblo otomí (ñhañhú)
+Se transmiten de generación en generación
+Son una fuente importante de economía local</p>
+
+      <div class="row g-2">
+            <div class="col-md-4">
+                <img src="img/tape1.jpeg" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-8">
+                <img src="img/tape.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+</section>
+
+            
+
+
+<section id="gastronomia" class="bg-light">
+    <div class="container">
+        <h2></h2>
+<h2>Gastronomía</h2>
+        <ul>
+<li> Platillos típicos
+
+<p> Barbacoa
+
+Cocida en horno de tierra
+Generalmente de borrego
+Se acompaña con consomé, tortillas y salsa</p>
+
+<p> Tlacoyos
+
+Hechos de masa de maíz azul o blanco
+Rellenos de frijol, haba o requesón
+Se sirven con nopales, queso y salsa</p>
+
+<p>Quelites
+
+Plantas silvestres comestibles (como quintoniles)
+Se preparan guisados o en tacos
+ Otros alimentos tradicionales</p>
+
+<p>Sopa de médula
+
+Caldo caliente con hueso y médula
+Muy común en fiestas y reuniones</p>
+
+<p>Mixiotes
+
+Carne (pollo o borrego) cocida con chile y especias
+Envuelta en penca de maguey</p>
+Bebidas tradicionales
+
+<p>Pulque
+
+Bebida fermentada del maguey
+Puede ser natural o “curado” con frutas</p>
+
+<p>Atole
+
+De maíz, espeso y caliente
+Sabores como vainilla, chocolate o frutas
+Dulces típicos
+Dulces de leche (jamoncillos)
+Frutas cristalizadas
+Pan tradicional</p>
+<p>Identidad gastronómica
+
+La comida de Temoaya se caracteriza por:
+
+Uso de maíz, maguey y plantas locales
+Recetas de origen prehispánico y colonial
+Preparación artesanal y comunitaria</li>
+        <div class="row g-3">
+            <div class="col-md-3">
+                <img src="img/hong.webp" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-3">
+                <img src="img/opc.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-3">
+                <img src="img/gastronomia.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+            <div class="col-md-3">
+                <img src="img/pul.webp"
+                     class="img-fluid gallery-img"
+                     >
+        </div>
+    </div>
+</section>
+           
+        </ul>
+    </div>
+</section>
+
+<section id="       vestimenta       " class="container">
+    <h2>Vestimenta</h2>
+    <p></p>
+    <div class="row g-2">
+            <div class="col-md-6">
+                <img src="img/vestimenta.jpeg"  class="img-fluid gallery-img1">
+            </div>
+
+            <div class="col-md-6">
+  <p>Destaca por sus bordados coloridos y prendas tradicionales...</p>
+   <p>Vestimenta femenina
+Es la más representativa y elaborada:
+
+Blusa bordada
+Con diseños de flores, animales y figuras geométricas en colores vivos. Cada bordado tiene significado cultural.
+Falda (enredo o chincuete)
+Generalmente oscura, larga y enrollada a la cintura.
+Faja
+Sirve para sujetar la falda y también como adorno.
+Rebozo
+Usado para cubrirse o cargar objetos/bebés.
+Accesorios
+Collares, listones en el cabello y, en ocasiones, aretes tradicionales.</p>
+<p>Vestimenta masculina
+
+Más sencilla, pero también tradicional:
+
+Camisa y pantalón de manta
+De color blanco o natural.
+Gabán de lana
+Muy común en zonas frías, tejido a mano.
+Sombrero
+De palma o fieltro.
+Huaraches
+Sandalias tradicionales de cuero.</p>
+<p><p> Materiales y elaboración
+Predominan el algodón y la lana
+Muchas prendas son hechas a mano
+Se usan técnicas tradicionales de bordado y tejido</p>
+<p>Uso actual
+Se utiliza en fiestas patronales, danzas y ceremonias
+Algunas personas mayores la usan en la vida diaria
+Es un símbolo fuerte de identidad otomí</p>
+<p> Significado cultural
+
+La vestimenta no es solo estética:
+
+Representa la historia y cosmovisión del pueblo otomí
+Identifica la comunidad o región
+Se transmite de generación en generación</p>
+            </div>
+
+            
+</section>
+
+<!-- GALERÍA -->
+<!-- GALERÍA CON MODAL -->
+<section id="galeria" class="bg-light">
+    <div class="container">
+        <h2>Galería</h2>
+
+        <div class="row g-3">
+            <div class="col-md-4">
+                <img src="img/rituales.jpeg" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/OIP.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/ceremonial.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+        </div>
+
+   <p></p>
+    <div class="row g-3">
+            <div class="col-md-4">
+                <img src="img/igl.jpg" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/nana.jpeg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/cco.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+        </div>
+            
+    </div>
+</section>
+
+
+
+<footer>
+    <p>&copy; ELABORADO POR ALUMNOS DE LA EPO 172 
+              CRISTOPHER JULIAN CALIXTO
+              JAVIER MAGDALENO MARGARITO
+              EDUARDO PASCUAL MEJIA ALVARADO
+              LUIS FERNANDO MIRANDA BAILON </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
